@@ -1,1 +1,1 @@
-{"version": "2.1.0", "released": "2026-12-12", "notes": "Required textbook must be a free, openly licensed textbook; paid books only as optional additional textbooks."}
+{"version": "2.1.1", "released": "2026-12-12", "notes": "Catches commercial textbooks the AI suggests as the required text; new Find a free open textbook step."}
