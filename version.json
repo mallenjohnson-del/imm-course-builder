@@ -1,1 +1,1 @@
-{"version": "2.1.1", "released": "2026-12-12", "notes": "Catches commercial textbooks the AI suggests as the required text; new Find a free open textbook step."}
+{"version": "2.2.0", "released": "2026-12-18", "notes": "Removed source verification: no [VERIFY] instructions in prompts, no source checklist, no confirmation requirement."}
