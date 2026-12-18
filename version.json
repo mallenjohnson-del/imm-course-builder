@@ -1,1 +1,1 @@
-{"version": "2.2.0", "released": "2026-12-18", "notes": "Removed source verification: no [VERIFY] instructions in prompts, no source checklist, no confirmation requirement."}
+{"version": "2.2.1", "released": "2026-12-18", "notes": "No [VERIFY] text in any prompt, including text carried over from older drafts or a reused prior syllabus."}
