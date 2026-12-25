@@ -1,1 +1,1 @@
-{"version": "2.2.1", "released": "2026-12-18", "notes": "No [VERIFY] text in any prompt, including text carried over from older drafts or a reused prior syllabus."}
+{"version": "2.2.2", "released": "2026-12-25", "notes": "Fixes from a full analysis: courses with no catalog hours, phone layout, accessibility labels, storage-full warning, calendar file validation."}
