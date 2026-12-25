@@ -1,1 +1,1 @@
-{"version": "2.2.2", "released": "2026-12-25", "notes": "Fixes from a full analysis: courses with no catalog hours, phone layout, accessibility labels, storage-full warning, calendar file validation."}
+{"version": "2.3.0", "released": "2026-12-25", "notes": "Faculty can use a free open textbook, their own textbook, or their textbook from a PDF or link."}
